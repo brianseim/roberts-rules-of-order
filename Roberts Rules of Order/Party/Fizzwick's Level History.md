@@ -301,7 +301,7 @@ Acrobatics 1, Bluff 5, Diplomacy 5, Disable Device 6, Escape Artist 4, Knowledge
 
 ---
 
-## Level 8 — Current
+## Level 8
 
 ### Stats Changes
 - HP: 60 (50 + 8 roll + 2 Con) — ⚠️ **FGU shows 57.** The L7 export confirms 50, so the L8 roll is the open question.
@@ -340,20 +340,66 @@ Full rank list: Acrobatics 1, Bluff 6, Diplomacy 6, Disable Device 7, Escape Art
 
 *Confirm Summon Monster I — intentional or FGU auto-population?
 
-### Planned: Level 9
-- ⚠️ **Accomplished Sneak Attacker cannot be taken twice.** It has no “may be taken multiple times” clause, and PF1e allows repeat feats only when the feat says so.
-- Sneak attack reaches **4d6** at L9 regardless: base rises to 3d6 (1d6 at 1st, +1d6 every four levels → 1st/5th/9th) plus the one Accomplished Sneak Attacker. Cap is ½ × 9 rounded up = **5** ✓.
-- The L9 feat slot is therefore free. **Weapon Finesse** is the strongest candidate: the rapier goes from +4/–1 to +10/+5, which makes 4d6 sneak attack deliverable in melee.
+### Equipment Gained During Level 8
+_Confirmed in `FizzwickTanglebramLevel8End.xml`._
 
-### Open Items
-_Full current list lives in [[Fizzwick Tanglebram]] under Open Items / Confirm with Robert._
+- **Belt of Giant Strength +2** (4,000 gp) — Str 5 → 7, modifier –3 → –2. First time Fitz has had a non-punitive Strength modifier.
+- **Amulet of Natural Armor +1** (2,000 gp) — AC 18 → 19
+- **Ring of Protection +1** (2,000 gp) — AC 19 → **20**; also +1 Touch AC and +1 CMD
+- Acid (flask) ×5, Caltrops, Potion of Cure Moderate Wounds (6 → 7)
+- **Map: Lurkwood Interior**, **Map: Riddleport Tunnels**, **Map: Viperwall** — story/loot
+- Wand of Identify 15 → 13 charges
 
-- ⚠️ **HP** — FGU 57 vs 60 here. Needs the L8 roll confirmed.
-- ⚠️ **Bardic performance 46/day** — confirm the +2/level line with Robert.
-- ⚠️ **Piercing Crescendo in FGU** still carries the stock class text (30 ft., no DC) — source of the DC 17.
-- ✅ ASI, Initiative, feats, speed, skills and spells are all entered correctly in the L8 export.
+### Open Items at Close of Level 8
+- ✅ **HP** — resolved at **60**. FGU was corrected from 57 mid-level; matches this log.
+- ✅ **Sneak attack label**, **Piercing Crescendo text**, **CL 8**, **Stealth**, **rapier damage**, **the Jar** — all corrected in FGU.
+- ⚠️ **Bardic performance 46/day** — still to confirm with Robert.
+- ⚠️ **Spell slots per day** — never updated in FGU; still read 6/5/2 at close of level 8 instead of 6/6/4.
+- ⚠️ **Coin** — treasure block re-populated while the old line items were left in place. Two conflicting sets.
 
 ---
 
-*History document current as of Level 8. GM: Robert Wilhelm. Campaign: Rise of the Runelords.*
+## Level 9 — Current
+_Level-up complete. Verified against `FizzwickTanglebramLevel9Start.xml` (10 Dec 2026)._
+
+### Stats Changes
+- HP: **70** — 60 + 8 (rolled) + 2 Con. _Revised 10 Dec 2026 from 5 to 8 (re-roll at the table). Note the level-8 roll was also an 8 — if the 8 was a memory of that roll rather than tonight's, level 9 is unrolled and HP stays 62 + the new die._
+- BAB: +6/+1 (unchanged — 3/4 progression gives 6 at both 8th and 9th), CMB **+3**, CMD **17**
+- **Fort +9** / Ref +13 / Will +8 — Fortitude base rises 2 → **3** at 9th (floor(9/3)); Reflex and Will bases stay at 6
+- AC **20** / Touch **15** / Flat-Footed **17** (amulet +1 natural, ring +1 deflection, both gained late in L8)
+- Speed: 30 ft. — Initiative: +9
+- Bardic Performance: **49 rounds/day** (4 + 8 Cha + 16 [+2/level, levels 2–9] + 12 feats + 9 FCB)
+- Sneak Attack: **+4d6** — base reaches 3d6 at 9th (1st/5th/9th) plus Accomplished Sneak Attacker. Cap ½ × 9 rounded up = 5 ✓
+- Piercing Crescendo: DC **22**, sonic **+4**, range **40 ft.** — all unchanged (½ of 9 is still 4; range next rises at 15th)
+- Bardic Knowledge: **+4** (unchanged — ½ of 9 rounds to 4)
+- Inspire Competence: **+3** (unchanged — next rises at 11th)
+- **No ability score increase** at 9th (ASIs fall on 4/8/12)
+- **No rogue talent** at 9th (talents fall on 2/6/10/14/18)
+
+### New Class Features
+- **Manifold Melody (Su)** — A songfilch of 9th level or higher creates **3 illusory duplicates** (+1 every two levels thereafter) that remain in his space, move with him, and mimic his movements, sounds and actions. Functions as _mirror image_ for as long as the performance is maintained. Illusion (figment); relies on audible **and visual** components. Replaces the bard's _inspire greatness_.
+
+### Spells
+- Spells known: **6 / 5 / 4 / 4** — new 3rd-level spell: **Pernicious Pranksters** (Songfilch table 5/4/3/3 + 1 per Robert's full-bard ruling)
+- Slots per day: **7 / 6 / 5** for 1st–3rd (L9 base 5/4/3 + 2 bonus at each level from Cha 26)
+- Save DCs unchanged: 1st **19** · 2nd **20** · 3rd **21**
+
+### Decisions Made
+1. **Feat: Weapon Finesse** (rapier). Rapier attack moves from Strength to Dexterity: **+5/+0 → +10/+5**. Damage still uses Strength (1d4−2) — the feat covers attack rolls only. Chosen over the Precise Shot recommendation.
+   - **Table ruling:** Weapon Finesse is selected for **one weapon** here. RAW has no selection step (_“With a light weapon, rapier, whip, or spiked chain made for a creature of your size category…”_), and the **bladed scarf** carries its own exception (_“You can use the Weapon Finesse feat… even though it isn't a light weapon”_, Varisia, Birthplace of Legends p. 14). Under RAW the scarf would attack at **+6/+1** instead of **+1/–4**. Left Strength-based per the table ruling.
+2. **New 3rd-level spell: Pernicious Pranksters** (bard 3, conjuration — summoning). Close range, 1 round/level (D), no save, no SR. Each round invisible fey make one random dirty trick / disarm / steal / trip maneuver at CL + Cha = **+17**, +4 more against foes who can't see invisible. DC 20 Bluff, Diplomacy or Intimidate as a standard action to choose the target and maneuver. Chosen over the Haste recommendation.
+3. **Eight skill ranks** allocated — see Skills below.
+
+### Corrections Logged at Level 9
+- **Accomplished Sneak Attacker, why it can't be taken twice.** Earlier notes said PF1e bars repeat feats unless stated. There is no such blanket rule. The operative text is in the Core Rulebook's **Benefit** entry: _“If a character has the same feat more than once, its benefits do not stack unless indicated otherwise in the description.”_ The feat has no **Special** line, so a second pick adds nothing. The dice cap is **not** the blocker — a second pick would reach 5d6 against a permitted 5d6. The cap exists because it equals a full rogue's own progression (both are ⌈level ÷ 2⌉), making this a catch-up feat for lagging sneak attackers.
+- **Bladed scarf: the printings differ, and this campaign uses the 19–20 one.** The _Rise of the Runelords Player's Guide_ table (p. 11) lists the scarf at **1d4 Small / 1d6 Medium, 19–20/×2, 2 lb., slashing**, exotic two-handed. The later Inner Sea World Guide / Adventurer's Armory printings, which d20pfsrd and Archives of Nethys reproduce, give **×2 at threat 20** instead. Use the Player's Guide version — **19–20/×2** — and FGU already matches it on both scarf entries. The sheet's other scarf details were corrected: it is two-handed with disarm and trip, and has **no reach** (reach was dropped in the move from 3.5).
+
+### Skills
+72 total ranks, all allocated. The 8 new ranks went to **Perception +3** (to 9, maxed for level) and **+1 each** to Acrobatics, Disable Device, Spellcraft, Stealth and Use Magic Device.
+
+Totals now: Perception **+12** · Stealth **+18** · Disable Device **+16** · Use Magic Device **+13** · Spellcraft **+12** · Acrobatics **+8** (+13 on jumps).
+
+---
+
+*History document current as of Level 9. GM: Robert Wilhelm. Campaign: Rise of the Runelords.*
 *Levels 2–8 bardic performance recalculated — the +2/level line had been omitted throughout.*
